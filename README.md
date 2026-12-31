@@ -5,8 +5,6 @@
 > **Where does a Brazilian marketplace lose customers and goodwill, and what should it fix first?**  
 > An end-to-end exploratory and business analysis of ~100,000 orders (2016–2018) across 9 relational tables using Python (`pandas`, `matplotlib`).
 
-Where does a Brazilian marketplace lose customers and goodwill, and what should it fix first? An end-to-end analysis of about 100,000 orders in Python (pandas, matplotlib).
-
 ## 1. Executive Summary
 
 - **Customers rarely come back.** Only **2.2%** of 93,358 customers bought on more than one day, and just **0.48%** buy again in the month after their first purchase.
@@ -90,7 +88,6 @@ The categories behind 80% of revenue also draw 82.5% of 1-star reviews, mostly b
 │   ├── raw/                      Original CSVs (never modified)
 │   ├── processed/                Order-level base table
 │   └── README.md                 Column definitions and data quality notes
-├── notebooks/                    Reserved for exploratory notebooks
 ├── reports/
 │   ├── figures/                  The four charts above
 │   ├── rfm_segment_summary.csv   Segment sizes and revenue
@@ -103,7 +100,7 @@ The categories behind 80% of revenue also draw 82.5% of 1-star reviews, mostly b
 └── README.md
 ```
 
-1. Download the nine CSVs from [Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) into `data/raw/`.
+1. Create a `data/raw/` folder and put the nine CSVs from [Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) in it.
 2. Run the scripts in order from the repository root:
 
 ```bash
