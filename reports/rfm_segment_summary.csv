@@ -1,0 +1,9 @@
+segment,definition,customers,pct_customers,revenue_brl,pct_revenue,avg_revenue_per_customer,median_recency_days
+Champions,"Repeat, recent, high spend",890,0.95,332510.39,2.16,373.61,87.5
+Loyal,"Repeat, active",560,0.6,139240.7,0.9,248.64,202.0
+At-Risk,"Repeat, not seen lately",565,0.61,174543.95,1.13,308.93,350.0
+New High-Value,"One-time, recent, high spend",14614,15.65,4419803.94,28.66,302.44,94.0
+New,"One-time, recent",21876,23.43,1595922.34,10.35,72.95,93.0
+Needs Attention,"One-time, mid recency",18342,19.65,2803740.29,18.18,152.86,220.0
+Lapsed High-Value,"One-time, old, high spend",13965,14.96,4311643.14,27.96,308.75,382.0
+Hibernating,"One-time, old, low spend",22546,24.15,1642369.0,10.65,72.85,386.0
